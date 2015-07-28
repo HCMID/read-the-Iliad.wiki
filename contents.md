@@ -19,11 +19,11 @@
     - The *mise-en-page* of the Venetus A
 - The texts of the Venetus A
     - Introductory material
-        -  The *Chrestomathy* attributed to Proclus
+        -  The *Chrestomathy* attributed to Proclus  (Brian Clark)
         -  Aristonicus, *On Signs*
-        -  A list of sources
+        -  A list of sources     (Brian Clark)
         -  Heliodorus, *Aethiopica*
-        -  An epigram attributed to the emperor Hadrian
+        -  An epigram attributed to the emperor Hadrian    (Brian Clark)
     -  *Iliad*
     -  The scholia
         -  main scholia

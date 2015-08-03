@@ -9,7 +9,7 @@
     - Abbreviations
     - Non-textual symbols and indexes
         - the Aristarchan critical signs
-        - epic similes
+        - epic similes (Christine Roughan)
         - catalog of ships
         - Q/A
         - famous stories
